@@ -4,7 +4,7 @@ i fork other peoples' hard work for a living.\
 dogs are my whole personality.\
 \
 \
-discord: architelos
+@architelos everywhere
 
 
 <!---
