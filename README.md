@@ -23,7 +23,7 @@
 
 <br>
 
-[![dog](https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUyMWlxYWExamVzbWNmMTF2cjV6N3o3aWFud2tzY283cDFpMjAzczV2MSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/yXBqba0Zx8S4/source.gif)](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTE3ZmM4NnFoOG1raWVlaHphZ3RtN3Btd2NoaGV6YnN5b3RyaWtjayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/yXBqba0Zx8S4/giphy.gif)
+<img src="https://media3.giphy.com/media/yXBqba0Zx8S4/giphy.gif">
 
 ##### thanks for visiting <3
 
