@@ -9,14 +9,14 @@
 
 **💕 interests**
 * full stack web dev
-* robotics, embedded systems
+* robotics, embedded systems (FTC)
 * developer tooling, libraries
 * game modding, reverse engineering
 
 **⚙️ tech**
 * python
 * javascript/typescript (react, node.js, express), css (tailwind), html, jsx
-* java (android apps / FTC)
+* java (android)
 * c# (game modding, unity)
 
 **👤 @architelos everywhere** 
