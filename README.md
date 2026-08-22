@@ -19,11 +19,12 @@
 * java (android)
 * c# (game modding, unity)
 
-**👤 @architelos everywhere** 
+**👤 @architelos everywhere**
+**✉️ architelos.dev@proton.me**
 
 <br>
 
-<img src="https://media3.giphy.com/media/yXBqba0Zx8S4/giphy.gif">
+<img src="https://media3.giphy.com/media/yXBqba0Zx8S4/giphy.gif" width="75%">
 
 ##### thanks for visiting <3
 
