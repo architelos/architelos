@@ -25,6 +25,7 @@
 <br>
 
 <img src="https://media3.giphy.com/media/yXBqba0Zx8S4/giphy.gif" width="75%">
+<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExc2ljaXh0ZXAzeXNvdWxkY3B0aGl5MThycWRvNXc4bTUzemU2dXczbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/7lsw8RenVcjCM/giphy.gif" width="100" alt="Footer GIF"/>
 
 ##### thanks for visiting <3
 
