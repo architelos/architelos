@@ -3,21 +3,20 @@
 ![views](https://komarev.com/ghpvc/?username=architelos&style=for-the-badge)
 ![repos](https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=public%20repos&query=%24.public_repos&url=https://api.github.com/users/architelos)
 
-### I build tools, script random things, and break the occasional PIDF loop.
+### I build tools, script random things, and design hardware.
 
 <br>
 
 **💕 interests**
+* game modding, reverse engineering
+* robotics, embedded systems (FIRST alum!)
 * full stack web dev
-* robotics, embedded systems (FTC)
 * developer tooling, libraries
 * game modding, reverse engineering
 
 **⚙️ tech**
-* python
-* javascript/typescript (react, node.js, express), css (tailwind), html, jsx
-* java (android)
-* c# (game modding, unity)
+* **hardware**: KiCad, STM32, AM32/Betaflight, iron + scope + multimeter
+* **software**: python, c, js/ts, java (android), c# (unity), react, nodejs, express, tailwind, html/css
 
 **👤 @architelos everywhere**
 **✉️ architelos.dev@proton.me**
