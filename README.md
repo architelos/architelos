@@ -8,8 +8,8 @@
 <br>
 
 **💕 interests**
-* game modding, reverse engineering
-* robotics, embedded systems (FIRST alum!)
+* embedded systems, PCB design
+* robotics (FIRST alum!)
 * full stack web dev
 * developer tooling, libraries
 * game modding, reverse engineering
